@@ -370,6 +370,14 @@
             }
           }
         },
+        "acp.hiddenAgents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Agent names to hide from the Agents list, e.g. [\"Auggie CLI\", \"Qoder CLI\"]. Use this to trim the built-in default agents down to the ones you use; names must match the keys in acp.agents exactly."
+        },
         "acp.chat.midRunPrompt": {
           "type": "string",
           "enum": [
